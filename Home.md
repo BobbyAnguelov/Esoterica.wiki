@@ -1,4 +1,5 @@
 Welcome to the Esoterica wiki!
 
-[Coding guidelines](CodingGuidelines.md)
-[Rendering](Rendering.md)
+[Coding guidelines](CodingGuidelines)
+
+[Rendering](Rendering)
